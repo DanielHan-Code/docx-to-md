@@ -1,0 +1,8 @@
+{
+  "name": "docx-to-md",
+  "description": "Convert Word (.docx) files to Markdown with image extraction. Handles Korean bold rendering, bracket escaping for Obsidian, and heading hierarchy.",
+  "author": {
+    "name": "DanielHan-Code",
+    "email": "hsj0461@gmail.com"
+  }
+}
